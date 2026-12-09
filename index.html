@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#161616">
+  <meta name="description" content="Независимый демонстрационный интерфейс страницы подключения Telegram.">
+  <title>Telegram · Проверка аккаунта</title>
+  <style>
+:root{color-scheme:dark;--bg:#161616;--panel:#212121;--line:#303030;--text:#e5e5e7;--muted:#858585;--yellow:#ffdf00;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);min-height:100dvh;font-size:16px;-webkit-font-smoothing:antialiased}button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}button:focus-visible{outline:2px solid var(--yellow);outline-offset:4px}button:disabled{opacity:.55;cursor:default}svg{width:24px;height:24px;flex-shrink:0;fill:currentColor}button svg{pointer-events:none}.app{width:min(100%,520px);margin:auto;padding:24px 16px max(24px,env(safe-area-inset-bottom))}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}.identity{display:flex;align-items:center;gap:10px;min-width:0}.avatar{width:36px;height:36px;border-radius:7px;background:#262626;display:grid;place-items:center;overflow:hidden;font-weight:650;font-size:17px}.avatar img{width:100%;height:100%;object-fit:cover}.identity-copy{display:grid;gap:3px}.identity-name{font-size:16px;font-weight:500;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.identity-type{font-size:12px;color:var(--muted);letter-spacing:.04em}.tools{display:flex;gap:8px}.icon-button{width:36px;height:36px;display:grid;place-items:center;background:#252525;border:1px solid #363636;border-radius:7px;font-size:14px}.icon-button svg{width:20px;height:20px;color:#a6a6a8}.summary{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}.summary-card{display:flex;align-items:center;gap:12px;min-height:78px;padding:14px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}.summary-card svg{color:var(--yellow);width:26px;height:26px}.summary-card strong{display:block;font-size:18px;font-weight:400;margin-bottom:4px}.summary-card span{display:block;color:var(--muted);font-size:14px}.session{background:var(--panel);border:1px solid var(--line);border-radius:8px;display:flex;align-items:center;gap:15px;padding:17px;margin-bottom:20px}.session svg{color:var(--yellow);width:24px;height:24px}.session strong{display:block;font-size:18px;font-weight:400;line-height:1;margin-bottom:7px}.session span{font-size:14px;color:var(--muted)}.tabs{display:flex;border-bottom:1px solid #292929;margin-bottom:20px}.tab{width:100%;padding:0 12px 13px;font-size:16px;display:flex;align-items:center;justify-content:center;gap:9px;border-bottom:2px solid var(--text)}.tab svg{width:18px;height:18px}.verification{border:1px solid #292929;background:#1c1c1c;border-radius:8px;overflow:hidden}.section-label{font-size:14px;letter-spacing:.02em;color:var(--muted);font-weight:400;padding:13px 15px;border-bottom:1px solid #292929;margin:0}.verification-body{padding:24px 18px 19px}.telegram-symbol{width:52px;height:52px;border:1px solid #363636;border-radius:9px;background:#252525;display:grid;place-items:center;margin-bottom:22px;color:var(--yellow)}.telegram-symbol svg{width:29px;height:29px}h1{font-size:24px;line-height:1.2;font-weight:550;letter-spacing:-.6px;margin:0 0 11px}.description{font-size:16px;line-height:1.5;color:#999;margin:0;max-width:360px}.details{margin:24px 0 25px;border-top:1px solid #303030}.detail{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid #303030;font-size:14px}.detail dt{color:var(--muted)}.detail dd{margin:0;text-align:right}.detail .awaiting{color:var(--yellow)}.primary{border:0;width:100%;min-height:49px;border-radius:7px;background:var(--yellow);color:#111;font-size:17px;font-weight:500;display:flex;align-items:center;justify-content:center;gap:10px;padding:13px 16px}.primary svg{width:20px;height:20px}.status{font-size:14px;color:#b5b5b5;line-height:1.5;margin:12px 0 0}.status:empty{display:none}.footer{margin:19px 8px 0;text-align:center;color:#808080;font-size:14px;line-height:1.55}.footer strong{font-weight:400;color:#aaa}.info-dialog{margin:auto;max-width:calc(100% - 32px);width:420px;padding:0;border:1px solid #363636;border-radius:12px;background:#1c1c1c;color:var(--text)}.info-dialog::backdrop{background:#0009}.dialog-header{display:flex;align-items:center;justify-content:space-between;padding:15px 18px;border-bottom:1px solid #303030}.dialog-header h2{font-size:18px;font-weight:500;margin:0}.dialog-body{padding:18px;font-size:16px;line-height:1.6;color:#aaa}.dialog-body p{margin:0}.dialog-body p+p{margin-top:14px}.close-button{border:0;background:transparent;color:#aaa;display:grid;place-items:center;padding:4px}.close-button svg{width:20px;height:20px}@media(min-width:700px){.app{padding-top:48px;padding-bottom:48px}.topbar{margin-bottom:28px}.summary-card{min-height:82px}.verification-body{padding:28px 24px 24px}}@media(prefers-reduced-motion:no-preference){button{transition:background .15s,opacity .15s}button:active{opacity:.75}}
+
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="telegram" viewBox="0 0 24 24"><path d="M21.5 3.2 18.3 20c-.2 1.2-.9 1.5-1.9.9l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.3L5.7 13.5.8 12c-1.1-.3-1.1-1.1.2-1.6L20.2 3c.9-.3 1.6.2 1.3 1.2z"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><path d="M17 9V7a5 5 0 0 0-10 0v2a3 3 0 0 0-3 3v7a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-7a3 3 0 0 0-3-3ZM9 7a3 3 0 0 1 6 0v2H9V7Z"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2c-5 0-9 2.3-9 5v2h18v-2c0-2.7-4-5-9-5Z"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 5h16v2H4zm0 6h16v2H4zm0 6h16v2H4z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6.4 5 5.6 5.6L17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4z"/></symbol>
+</svg>
+<main class="app">
+  <header class="topbar">
+    <div class="identity"><span class="avatar" aria-hidden="true"><svg><use href="#user"/></svg></span><div class="identity-copy"><span class="identity-name" data-text="account">Аккаунт Telegram</span><span class="identity-type" data-text="preview">ДЕМОНСТРАЦИЯ</span></div></div>
+    <div class="tools"><button class="icon-button" id="language" type="button" aria-label="Switch language to English">EN</button><button class="icon-button" id="info" type="button" aria-label="О странице"><svg aria-hidden="true"><use href="#menu"/></svg></button></div>
+  </header>
+  <section class="summary" aria-label="Подключение аккаунта">
+    <div class="summary-card"><svg aria-hidden="true"><use href="#telegram"/></svg><div><strong>Telegram</strong><span data-text="session">Сессия</span></div></div>
+    <div class="summary-card"><svg aria-hidden="true"><use href="#user"/></svg><div><strong>—</strong><span data-text="profile">Профиль</span></div></div>
+  </section>
+  <div class="session"><svg aria-hidden="true"><use href="#lock"/></svg><div><strong>—</strong><span data-text="connection">Подключение аккаунта</span></div></div>
+  <div class="tabs"><div class="tab"><svg aria-hidden="true"><use href="#lock"/></svg><span data-text="tab">Проверка</span></div></div>
+  <section class="verification" aria-labelledby="page-title">
+    <h2 class="section-label" data-text="section">TELEGRAM ACCOUNT</h2>
+    <div class="verification-body">
+      <div class="telegram-symbol"><svg aria-hidden="true"><use href="#telegram"/></svg></div>
+      <h1 id="page-title" data-text="title">Подключение Telegram</h1>
+      <p class="description" data-text="description">Страница подключения аккаунта в оформлении, похожем на интерфейс маркетплейса.</p>
+      <dl class="details">
+        <div class="detail"><dt data-text="accountType">Аккаунт</dt><dd>Telegram</dd></div>
+        <div class="detail"><dt data-text="statusLabel">Статус</dt><dd class="awaiting" data-text="statusValue">Не подключён</dd></div>
+      </dl>
+      <button class="primary" id="continue" type="button"><svg aria-hidden="true"><use href="#telegram"/></svg><span data-text="button">Продолжить</span></button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+  <p class="footer" data-text="footer">Независимый демонстрационный интерфейс.<br>Не является приложением MRKT.</p>
+</main>
+<dialog class="info-dialog" id="info-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-header"><h2 id="dialog-title" data-text="aboutTitle">О странице</h2><button class="close-button" id="close-info" type="button" aria-label="Закрыть"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+  <div class="dialog-body"><p data-text="aboutText">Это независимая демонстрация оформления страницы. Подключение Telegram и сервер проверки пока не настроены.</p><p data-text="aboutPrivacy">Эта страница не запрашивает пароли, коды входа и не отправляет данные аккаунта.</p></div>
+</dialog>
+<script>
+const text = {
+  ru: {account:'Аккаунт Telegram',preview:'ДЕМОНСТРАЦИЯ',session:'Сессия',profile:'Профиль',connection:'Подключение аккаунта',tab:'Проверка',section:'TELEGRAM ACCOUNT',title:'Подключение Telegram',description:'Подключение аккаунта Telegram в одном окне.',accountType:'Аккаунт',statusLabel:'Статус',statusValue:'Не подключён',button:'Продолжить',footer:'Независимый демонстрационный интерфейс.<br>Не является приложением MRKT.',aboutTitle:'О странице',aboutText:'Это независимая демонстрация оформления страницы. Подключение Telegram и сервер проверки пока не настроены.',aboutPrivacy:'Эта страница не запрашивает пароли, коды входа и не отправляет данные аккаунта.',notConnected:'Это демонстрация интерфейса. Проверка Telegram пока не подключена.',pageTitle:'Telegram · Проверка аккаунта',languageLabel:'Switch language to English',infoLabel:'О странице',closeLabel:'Закрыть'},
+  en: {account:'Telegram account',preview:'UI PREVIEW',session:'Session',profile:'Profile',connection:'Account connection',tab:'Verification',section:'TELEGRAM ACCOUNT',title:'Connect Telegram',description:'Connect your Telegram account in one place.',accountType:'Account',statusLabel:'Status',statusValue:'Not connected',button:'Continue',footer:'Independent interface demonstration.<br>Not affiliated with MRKT.',aboutTitle:'About this page',aboutText:'This is an independent interface demonstration. Telegram connection and the verification server have not been configured.',aboutPrivacy:'This page does not request passwords or login codes and does not transmit account data.',notConnected:'This is an interface demo. Telegram verification is not connected yet.',pageTitle:'Telegram · Account verification',languageLabel:'Переключить язык на русский',infoLabel:'About this page',closeLabel:'Close'}
+};
+let language='ru';
+let statusVisible=false;
+const status=document.getElementById('status');
+const dialog=document.getElementById('info-dialog');
+function applyLanguage(){
+  document.documentElement.lang=language;
+  document.title=text[language].pageTitle;
+  for(const element of document.querySelectorAll('[data-text]')){
+    const value=text[language][element.dataset.text];
+    if(element.dataset.text==='footer')element.innerHTML=value;
+    else element.textContent=value;
+  }
+  document.getElementById('language').textContent=language==='ru'?'EN':'RU';
+  document.getElementById('language').setAttribute('aria-label',text[language].languageLabel);
+  document.getElementById('info').setAttribute('aria-label',text[language].infoLabel);
+  document.getElementById('close-info').setAttribute('aria-label',text[language].closeLabel);
+  if(statusVisible)status.textContent=text[language].notConnected;
+}
+document.getElementById('language').addEventListener('click',()=>{language=language==='ru'?'en':'ru';applyLanguage();});
+document.getElementById('continue').addEventListener('click',()=>{statusVisible=true;status.textContent=text[language].notConnected;});
+document.getElementById('info').addEventListener('click',()=>dialog.showModal());
+document.getElementById('close-info').addEventListener('click',()=>dialog.close());
+dialog.addEventListener('click',event=>{if(event.target===dialog){const bounds=dialog.getBoundingClientRect();if(event.clientX<bounds.left||event.clientX>bounds.right||event.clientY<bounds.top||event.clientY>bounds.bottom)dialog.close();}});
+applyLanguage();
+
+</script>
+</body>
+</html>

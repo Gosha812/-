@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a09">
+  <meta name="description" content="Колян Наумов — сайты, Telegram-боты и Mini Apps. От первой идеи до красивого работающего продукта.">
+  <meta property="og:title" content="КОЛЯН — сайты с характером">
+  <meta property="og:description" content="Сайты. Боты. Mini Apps. Продуманно, красиво, по делу.">
+  <meta property="og:type" content="website">
+  <title>КОЛЯН — сайты и Telegram-боты</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/fonts.css">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#services">Перейти к содержимому</a>
+  <header class="header" id="header">
+    <a class="brand" href="#top" aria-label="КОЛЯН — в начало">КН<span aria-hidden="true">✳</span></a>
+    <nav class="navigation" aria-label="Основная навигация"><a href="#services">Услуги</a><a href="#work">Работы</a><a href="#process">Процесс</a></nav>
+    <button class="button header-cta" data-brief>Обсудить проект<span class="button-dot" aria-hidden="true"></span></button>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+  </header>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Мобильная навигация" hidden><a href="#services">Услуги</a><a href="#work">Работы</a><a href="#process">Процесс</a><button class="button" data-brief>Обсудить проект</button></nav>
+  <main>
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <canvas id="dot-field" aria-hidden="true"></canvas>
+      <div class="hero-top"><span>Независимая digital-студия</span><span>Дизайн + код + немного магии</span></div>
+      <div class="wordmark-wrap"><h1 id="hero-title">КОЛЯН<span class="wordmark-star" aria-hidden="true">✳</span></h1><span class="hero-signature">Наумов. Приятно познакомиться.</span></div>
+      <div class="hero-bottom"><div><p class="eyebrow">Сложное — просто.</p><h2>Сайты с характером.<br>Боты с пользой.</h2><p class="hero-description">Превращаю «а можно вот так?»<br>в «да, уже работает».</p></div><a class="scroll-link" href="#work"><span class="scroll-orbit" aria-hidden="true"><i></i></span><span>Посмотреть,<br>что получается</span></a></div>
+      <div class="hero-footer"><span>САЙТЫ / TELEGRAM / MINI APPS</span><span>Сделано с вниманием к деталям</span></div>
+    </section>
+    <div class="ticker" aria-hidden="true"><div><span>От идеи до запуска</span><b>✳</b><span>Красиво. Понятно. Работает.</span><b>✳</b><span>Меньше рутины, больше дела</span><b>✳</b><span>От идеи до запуска</span><b>✳</b><span>Красиво. Понятно. Работает.</span><b>✳</b><span>Меньше рутины, больше дела</span><b>✳</b></div></div>
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="section-heading reveal"><p class="eyebrow">Чем могу помочь</p><h2 id="services-title">Хорошая идея.<br><span class="muted">Правильная реализация.</span></h2><p class="heading-note">Один специалист, весь путь.<br>От первого наброска до кнопки «запустить».</p></div>
+      <div class="service-list">
+        <button class="service reveal" data-service="Сайт"><span class="service-icon" aria-hidden="true">⌘</span><span class="service-name">Сайты с нуля<span>Лендинги, корпоративные сайты, магазины</span></span><span class="service-description">Чтобы вас заметили.<br>И захотели остаться.</span><span class="service-plus" aria-hidden="true">+</span></button>
+        <button class="service reveal" data-service="Telegram-бот"><span class="service-icon icon-bot" aria-hidden="true">⌑</span><span class="service-name">Telegram-боты<span>Заявки, продажи, поддержка</span></span><span class="service-description">Отвечают, помогают, собирают заявки.<br>Даже когда вы отдыхаете.</span><span class="service-plus" aria-hidden="true">+</span></button>
+        <button class="service reveal" data-service="Mini App"><span class="service-icon" aria-hidden="true">▧</span><span class="service-name">Mini Apps<span>Приложения прямо в Telegram</span></span><span class="service-description">Целый сервис в привычном чате.<br>Без лишних скачиваний.</span><span class="service-plus" aria-hidden="true">+</span></button>
+        <button class="service reveal" data-service="Автоматизация"><span class="service-icon" aria-hidden="true">✳</span><span class="service-name">Автоматизация<span>Интеграции, таблицы, уведомления</span></span><span class="service-description">Всё, что повторяется,<br>может происходить само.</span><span class="service-plus" aria-hidden="true">+</span></button>
+      </div>
+    </section>
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <div class="section-heading reveal"><p class="eyebrow">Можно посмотреть. Можно попробовать.</p><h2 id="work-title">Идеи, которые<br><span class="muted">обрели форму.</span></h2><p class="heading-note">Интерактивные концепты.<br>Нажмите на проект — внутри маленькое демо.</p></div>
+      <div class="projects">
+        <button class="project project-orbit reveal" data-demo="orbit" aria-label="Открыть демо сайта ORBIT"><span class="project-tag">Сайт / концепт</span><div class="browser-frame"><div class="browser-bar"><span class="window-dots">● ● ●</span><span>orbit.studio</span><span>⊕</span></div><div class="orbit-page"><div class="orbit-nav"><b>orbit®</b><span>Sound beyond ordinary.</span><span>Menu +</span></div><div class="orbit-art"><div class="orbit-disc"><span>o.</span></div><div class="orbit-ring ring-one"></div><div class="orbit-ring ring-two"></div><div class="orbit-ring ring-three"></div></div><div class="orbit-bottom"><strong>FEEL<br>THE FREQUENCY.</strong><span>Новая форма звука.<br>Твоя собственная орбита.</span></div></div></div><span class="project-caption"><strong>ORBIT<span>Музыка, которую видно</span></strong><span class="round-plus">+</span></span></button>
+        <button class="project project-shop reveal" data-demo="shop" aria-label="Открыть демо Telegram-магазина"><span class="project-tag">Telegram / Mini App / концепт</span><div class="shop-decoration" aria-hidden="true">shop.</div><div class="phone"><div class="phone-island"></div><div class="phone-header"><span>Закрыть</span><b>КОЛЯН SHOP</b><span>•••</span></div><div class="phone-content"><span class="mini-label">EVERYDAY ESSENTIALS</span><h3>Твои вещи.<br>Твой ритм.</h3><div class="product-grid"><div class="mini-product"><div class="product-image"><svg viewBox="0 0 160 150" aria-hidden="true"><path fill="#d5ddc1" d="m40 35 25-12q15 12 30 0l25 12 26 33-27 19-9-13v62H50V74l-9 13-27-19z"/><path fill="none" stroke="#9ca88a" stroke-width="2" d="M65 23q15 23 30 0M51 74l-9-39m68 39 9-39"/></svg></div><b>Everyday Tee</b><span>2 400 ₽ <i>+</i></span></div><div class="mini-product"><div class="product-image violet"><svg viewBox="0 0 160 150" aria-hidden="true"><path fill="#a49ac3" d="m43 43 23-10q14 9 28 0l23 10 25 58-26 10-10-24v51H54V87l-10 24-26-10z"/><path fill="#8b7ea9" d="M62 36Q52 4 80 6q28-2 18 30L80 57z"/><path fill="none" stroke="#c6bde0" stroke-width="2" d="M66 103h28v19H66zM77 57v25m6-25v25"/></svg></div><b>Cloud Hoodie</b><span>5 900 ₽ <i>+</i></span></div></div><div class="phone-cart">Открыть каталог <span>✳</span></div></div></div><span class="floating-note"><span>✓</span> Всё внутри Telegram</span><span class="project-caption"><strong>КОЛЯН SHOP<span>От «привет» до покупки</span></strong><span class="round-plus">+</span></span></button>
+        <button class="project project-dashboard reveal" data-demo="dashboard" aria-label="Открыть демо панели заказов"><div class="dashboard-left"><span class="project-tag">Автоматизация / концепт</span><h3>Всё под контролем.<br><span>И без ста таблиц.</span></h3><span class="dashboard-open">Попробовать панель <span class="round-plus">+</span></span></div><div class="dashboard-preview"><div class="dash-top"><b>pulse<span>✳</span></b><span>Обзор проекта</span><span class="dash-avatar">К</span></div><div class="dash-stats"><div><span>Выручка за неделю</span><strong>184 500 <small>₽</small></strong><em>+24,8% к прошлой неделе</em></div><div class="stat-mini"><span>Заказы</span><strong>128</strong><span>за 7 дней</span></div></div><div class="chart" aria-hidden="true"><i style="--h:35%"></i><i style="--h:49%"></i><i style="--h:40%"></i><i style="--h:65%"></i><i style="--h:51%"></i><i style="--h:77%"></i><i style="--h:69%"></i><i style="--h:91%"></i><i style="--h:81%"></i><i style="--h:100%"></i><i style="--h:87%"></i><i style="--h:112%"></i></div><div class="dash-notification"><span>✓</span><div>Новый заказ #1042<small>Только что · 5 900 ₽</small></div><b>Принят</b></div></div></button>
+      </div>
+    </section>
+    <section class="section process" id="process" aria-labelledby="process-title"><div class="section-heading reveal"><p class="eyebrow">Без сложных слов и исчезновений</p><h2 id="process-title">От «есть мысль»<br><span class="muted">до «всё, запускаем».</span></h2></div><div class="process-grid"><article class="process-step reveal"><div class="step-visual conversation" aria-hidden="true"><span>А можно вот так?</span><span>Давайте разберёмся ✳</span></div><h3>Знакомимся</h3><p>Разбираемся в задаче, аудитории и результате. Фиксируем объём, сроки и стоимость до начала работы.</p></article><article class="process-step reveal"><div class="step-visual wireframe" aria-hidden="true"><div><i></i><i></i><i></i><b>Ваша идея</b></div><span>✳</span></div><h3>Находим форму</h3><p>Собираем структуру и дизайн. Вы видите будущий продукт и можете поправить детали ещё до кода.</p></article><article class="process-step reveal"><div class="step-visual code-visual" aria-hidden="true"><span>&lt;idea&gt;</span><b>makeItWork<span>()</span></b><span>&lt;/reality&gt;</span></div><h3>Собираем</h3><p>Пишем код и показываем промежуточный результат. Проверяем сценарии, скорость и удобство на телефоне.</p></article><article class="process-step reveal"><div class="step-visual launch-visual" aria-hidden="true"><span>✳</span><b>Всё работает</b></div><h3>Запускаем</h3><p>Подключаем домен, публикуем и передаём проект. Объясняем, как всё устроено и что делать дальше.</p></article></div></section>
+    <section class="section contact" id="contact" aria-labelledby="contact-title"><div class="contact-orbit" aria-hidden="true"></div><p class="eyebrow reveal">Большие штуки начинаются с маленькой идеи</p><h2 class="reveal" id="contact-title">Ну что,<br><span>сделаем красиво?</span></h2><button class="button button-lime reveal" data-brief>Начать с идеи <span aria-hidden="true">✳</span></button><p class="contact-note reveal">Пара вопросов — и у вас готов бриф на проект.</p></section>
+  </main>
+  <footer class="footer"><a class="footer-logo" href="#top">КОЛЯН<span>✳</span></a><div><span>Колян Наумов · вымышленный бренд</span><span>Дизайн, код и здравый смысл.</span></div><a href="#top" class="back-top">В начало</a><span>© <span id="year">2026</span></span></footer>
+  <dialog id="brief-dialog" class="modal brief-modal" aria-labelledby="brief-title">
+    <div class="modal-top"><span class="eyebrow">Начнём с главного</span><button class="close-modal" data-close aria-label="Закрыть">×</button></div>
+    <h2 id="brief-title">Что создаём?</h2>
+    <p class="modal-intro">Расскажите о задаче. Можно отправить заявку студии или скачать бриф файлом.</p>
+    <form id="brief-form">
+      <fieldset class="service-choice"><legend>Тип проекта</legend><label><input type="checkbox" name="service" value="Сайт"><span>Сайт</span></label><label><input type="checkbox" name="service" value="Telegram-бот"><span>Telegram-бот</span></label><label><input type="checkbox" name="service" value="Mini App"><span>Mini App</span></label><label><input type="checkbox" name="service" value="Автоматизация"><span>Автоматизация</span></label></fieldset>
+      <label class="field">Ваша идея <textarea name="idea" required minlength="10" maxlength="4000" rows="3" placeholder="Для кого проект, какую задачу он должен решить?"></textarea><span class="field-note">Хотя бы 10 символов, чтобы зафиксировать суть.</span></label>
+      <div class="field-row"><label class="field">Как к вам обращаться<input name="name" maxlength="80" autocomplete="given-name" placeholder="Имя или псевдоним"></label><label class="field">Когда нужен результат<select name="deadline"><option>Пока обсуждаю идею</option><option>В течение месяца</option><option>За 1–3 месяца</option><option>Есть конкретная дата</option></select></label></div>
+      <label class="field">Как с вами связаться <span class="field-note">Необязательно, если пока хотите только скачать бриф.</span><input name="contact" maxlength="200" placeholder="Telegram или email"></label>
+      <label class="website-field" aria-hidden="true">Ваш сайт<input name="website" tabindex="-1" autocomplete="off"></label>
+      <div class="brief-actions"><button class="button button-lime send-brief" type="submit" value="send" disabled>Отправить заявку</button><button class="button download-brief" type="submit" value="download">Скачать бриф</button></div>
+      <p class="privacy-note">Отправленная заявка доступна только владельцу студии. При скачивании бриф не сохраняется в панели.</p>
+      <p class="form-message" role="status" id="brief-status"></p>
+      <button class="receipt-button" type="button" id="check-receipt" hidden>Проверить статус заявки</button>
+    </form>
+  </dialog>
+  <dialog id="demo-dialog" class="modal demo-modal" aria-labelledby="demo-title"><div class="modal-top"><span class="eyebrow" id="demo-label">Интерактивный концепт</span><button class="close-modal" data-close aria-label="Закрыть">×</button></div><div id="demo-content"><h2 id="demo-title">Демо проекта</h2></div></dialog>
+</body>
+</html>

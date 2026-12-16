@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#090a09"><title>Заявки — КОЛЯН</title><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/style.css"><script src="/admin.js" defer></script></head>
+<body class="admin-body">
+  <header class="admin-header"><a class="brand" href="/">КН<span aria-hidden="true">✳</span></a><span>Панель студии</span><button id="logout" class="button" hidden>Выйти</button></header>
+  <main class="admin-main">
+    <section id="login-view" class="admin-login"><p class="eyebrow">Закрытый раздел</p><h1>Идеи ждут<br><span class="muted">своего запуска.</span></h1><p>Войдите, чтобы просматривать заявки и менять их статус.</p><form id="login-form"><label class="field">Пароль владельца<input type="password" name="password" required autocomplete="current-password" maxlength="512"></label><button class="button button-lime" type="submit">Войти</button></form></section>
+    <section id="inbox-view" hidden><div class="inbox-heading"><div><p class="eyebrow">От первого сообщения до запуска</p><h1>Заявки.</h1></div><button class="button" id="refresh">Обновить</button></div><div class="inbox-totals" id="inbox-totals"></div><nav class="demo-filters" id="inbox-filters" aria-label="Статус заявок"><button data-status="all" class="active" aria-pressed="true">Все</button><button data-status="new" aria-pressed="false">Новые</button><button data-status="in_progress" aria-pressed="false">В работе</button><button data-status="done" aria-pressed="false">Завершены</button><button data-status="archived" aria-pressed="false">Архив</button></nav><p class="admin-empty" id="empty-state" hidden>Здесь появятся заявки, отправленные с сайта.</p><div id="brief-list" class="brief-list"></div><p class="field-note" id="list-note"></p></section>
+    <p id="admin-status" class="admin-status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

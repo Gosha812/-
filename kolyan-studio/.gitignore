@@ -1,0 +1,8 @@
+dist/
+node_modules/
+*.zip
+.DS_Store
+.openai/
+data/
+.env
+*.sqlite*
